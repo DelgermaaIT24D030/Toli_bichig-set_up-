@@ -175,7 +175,20 @@ namespace Toli_bichig1
         }
         private void btnAbout_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Англи - Монгол - Орос толь бичгийн програм", "Тухай", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            string medeelel =
+         "Толь бичиг\n" +
+         "Хувилбар: 1.0.0.0\n\n" +
+         "Англи – Монгол – Орос толь бичиг.\n\n" +
+         "Оюутны код: M.IT24D030\n" +
+         "Оюутан: Б.Дэлгэрмаа\n" +
+         "Copyright © 2026";
+
+            MessageBox.Show(
+        medeelel,
+        "Програмын тухай",
+        MessageBoxButtons.OK,
+        MessageBoxIcon.Information
+        );
         }
 
         private void btnExit_Click(object sender, EventArgs e)
