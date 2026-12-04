@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37906.3 d17.14
+VisualStudioVersion = 17.14.37906.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Toli_bichig1", "Toli_bichig1\Toli_bichig1.csproj", "{AF586AAF-60EF-4651-ABE6-2DF34F8115C0}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Setup5", "..\Setup5\Setup5\Setup5.vdproj", "{C4C9168D-3978-B61D-AA11-2C041D4B1C2F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{AF586AAF-60EF-4651-ABE6-2DF34F8115C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AF586AAF-60EF-4651-ABE6-2DF34F8115C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AF586AAF-60EF-4651-ABE6-2DF34F8115C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4C9168D-3978-B61D-AA11-2C041D4B1C2F}.Debug|Any CPU.ActiveCfg = Debug
+		{C4C9168D-3978-B61D-AA11-2C041D4B1C2F}.Debug|Any CPU.Build.0 = Debug
+		{C4C9168D-3978-B61D-AA11-2C041D4B1C2F}.Release|Any CPU.ActiveCfg = Release
+		{C4C9168D-3978-B61D-AA11-2C041D4B1C2F}.Release|Any CPU.Build.0 = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
